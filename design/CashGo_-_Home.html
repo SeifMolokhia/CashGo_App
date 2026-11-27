@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-background": "#151c27", "surface": "#f9f9ff", "outline-variant": "#bccac0", "tertiary-fixed-dim": "#ffb3ae", "primary": "#006948", "tertiary-fixed": "#ffdad7", "on-secondary-fixed": "#141b2b", "secondary": "#575e70", "on-error-container": "#93000a", "surface-dim": "#d3daea", "on-primary-fixed-variant": "#005137", "error": "#ba1a1a", "on-secondary": "#ffffff", "tertiary": "#9b3e3b", "inverse-primary": "#68dba9", "surface-container-lowest": "#ffffff", "surface-bright": "#f9f9ff", "on-primary-container": "#f5fff7", "surface-container": "#e7eefe", "on-primary": "#ffffff", "secondary-fixed": "#dce2f7", "on-tertiary-fixed": "#410004", "primary-fixed-dim": "#68dba9", "on-primary-fixed": "#002114", "error-container": "#ffdad6", "surface-tint": "#006c4a", "secondary-fixed-dim": "#c0c6db", "primary-container": "#00855d", "on-tertiary": "#ffffff", "on-error": "#ffffff", "inverse-on-surface": "#ebf1ff", "primary-fixed": "#85f8c4", "inverse-surface": "#2a313d", "surface-container-high": "#e2e8f8", "on-secondary-container": "#5c6274", "outline": "#6d7a72", "on-secondary-fixed-variant": "#404758", "on-tertiary-fixed-variant": "#7f2928", "surface-variant": "#dce2f3", "background": "#f9f9ff", "secondary-container": "#d9dff5", "surface-container-low": "#f0f3ff", "on-surface-variant": "#3d4a42", "tertiary-container": "#ba5551", "on-surface": "#151c27", "surface-container-highest": "#dce2f3", "on-tertiary-container": "#fffbff" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-xs": "0.25rem", "space-lg": "1.5rem", "space-sm": "0.5rem", "margin-desktop": "2rem", "margin": "1rem", "space-xl": "2rem", "gutter": "1rem", "gutter-desktop": "1.5rem", "space-md": "1rem" }, "fontFamily": { "display-currency": [ "Space Grotesk" ], "label-numeric": [ "JetBrains Mono" ], "body-md": [ "Hanken Grotesk" ], "body-sm": [ "Hanken Grotesk" ], "headline-lg": [ "Space Grotesk" ], "body-lg": [ "Hanken Grotesk" ], "headline-sm": [ "Space Grotesk" ], "code-otp": [ "JetBrains Mono" ], "display-currency-mobile": [ "Space Grotesk" ], "headline-lg-mobile": [ "Space Grotesk" ], "code-otp-mobile": [ "JetBrains Mono" ], "headline-md": [ "Space Grotesk" ], "label-caps": [ "JetBrains Mono" ] }, "fontSize": { "display-currency": [ "48px", { "lineHeight": "52px", "letterSpacing": "-0.03em", "fontWeight": "700" } ], "label-numeric": [ "13px", { "lineHeight": "16px", "fontWeight": "500" } ], "body-md": [ "14px", { "lineHeight": "20px", "fontWeight": "400" } ], "body-sm": [ "12px", { "lineHeight": "16px", "fontWeight": "500" } ], "headline-lg": [ "32px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "body-lg": [ "16px", { "lineHeight": "24px", "fontWeight": "400" } ], "headline-sm": [ "18px", { "lineHeight": "24px", "fontWeight": "600" } ], "code-otp": [ "32px", { "lineHeight": "36px", "letterSpacing": "0.24em", "fontWeight": "700" } ], "display-currency-mobile": [ "36px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "headline-lg-mobile": [ "26px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "code-otp-mobile": [ "26px", { "lineHeight": "30px", "letterSpacing": "0.18em", "fontWeight": "700" } ], "headline-md": [ "22px", { "lineHeight": "28px", "fontWeight": "600" } ], "label-caps": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600" } ] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="CashGo Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBeiWwN_jSZbXcAibgJBmfDFZjJ6R0FWyUiJInxQcl7LpPHBcih9XccpUxdSDXkTQzj5fZyCfP1ZUtJim-TO8389CXEiYVaDyNY2ZvzZQKrmx2OodmOZsp9tuqTlKd6XKoqSEwwco1D0PEFnUQ_4eJRzFKFM3l1i1pcAY61eSzeQucpE68CesF09aDl3qiyAVDRgdqGPB28cGIHFK35bL8CHJj7dtSHKcmlvv3yLMmp"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-primary tracking-tight truncate">CashGo</span><span class="font-body-sm text-body-sm text-on-surface-variant truncate">Home</span></div></div><div class="flex items-center gap-space-sm flex-shrink-0"><div class="h-9 px-space-sm bg-surface-container rounded-full flex items-center gap-space-xs text-on-surface-variant"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span><span class="font-label-caps text-label-caps font-semibold uppercase tracking-wider text-on-surface">Cairo, EG</span></div><button aria-label="User Profile" class="w-11 h-11 flex items-center justify-center rounded-full"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9oS0mnDBbUt55kqkYsfJ-1gRD5T3XruRPvZZGfm8JjXPaGk8PZgDQq5l5rwSBpGDtExlTSXXRA8_L6cI-EnvQSUIJBPmYf4ImDzsnRpLL6K2m1LoVWWZZw7SfJht72sQq7HCr5tMU3QymsFnSkw1nb21v4877l4e0Y5cNVFBLTVAO6ifC_AIk9aRbldwhKwpH4pUoMTeD3rI4HG3En8FionBaVo4HdpADy-pZ5as"/></button></div></div></header><main class="flex-1 flex flex-col relative w-full px-margin pt-16 pb-24 bg-surface"><div class="flex flex-col w-full pb-6 space-y-space-lg">
+<!-- Active Booking Flash Banner / Status Card -->
+<section class="w-full">
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-sm relative overflow-hidden">
+<!-- Subtle top tint bar without border -->
+<div class="absolute top-0 left-0 right-0 h-1 bg-primary"></div>
+<div class="flex items-start justify-between gap-space-sm mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-[18px]">local_shipping</span>
+</span>
+<span class="font-label-caps text-label-caps uppercase text-primary font-bold tracking-wider">Active Reservation</span>
+</div>
+<span class="font-label-numeric text-label-numeric font-semibold text-on-surface-variant bg-surface-container px-space-xs py-0.5 rounded">
+          14:15 – 14:45
+        </span>
+</div>
+<div class="flex flex-col mb-space-md">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">
+          Mobile ATM Van #04
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">
+          Arriving at <span class="font-semibold text-on-surface">AUC Gate 4</span> in <span class="font-label-numeric font-bold text-primary">35 mins</span>
+</p>
+</div>
+<!-- Progressive ETA Progress Metric -->
+<div class="w-full bg-surface-container rounded-full h-1.5 mb-space-md overflow-hidden">
+<div class="bg-primary h-full rounded-full transition-all duration-500" style="width: 68%;"></div>
+</div>
+<!-- Action Row -->
+<div class="flex items-center justify-between gap-space-sm pt-space-xs">
+<div class="flex items-center gap-space-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-primary">pin</span>
+<span class="font-label-caps text-label-caps font-semibold">CODE LOCKED</span>
+</div>
+<button class="inline-flex items-center justify-center gap-1.5 px-space-md py-2 bg-surface-container-highest active:bg-surface-container-high text-on-surface rounded-lg font-headline-sm text-body-sm font-semibold transition-all" id="viewOtpBtn">
+<span>View OTP &amp; Track</span>
+<span class="material-symbols-outlined text-[16px] text-primary">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Hero Direct Action Section -->
+<section class="flex flex-col space-y-space-md">
+<div class="space-y-space-xs">
+<span class="font-label-caps text-label-caps uppercase text-secondary font-bold tracking-widest">Rapid Cash Dispatch</span>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-background tracking-tight">
+        Get cash delivered or join a group stop.
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        High-grade armored mobile ATMs stationed across New Cairo, Zamalek &amp; Smart Village.
+      </p>
+</div>
+<!-- Dominant Primary CTA -->
+<button class="w-full h-14 bg-primary active:bg-primary-container text-on-primary rounded-xl font-headline-sm text-headline-sm font-bold flex items-center justify-between px-space-lg shadow-md transition-transform active:scale-[0.99]">
+<span class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[24px]">payments</span>
+<span>Get cash</span>
+</span>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-numeric text-label-numeric uppercase text-on-primary/90 font-medium tracking-wider">Fast Route</span>
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</div>
+</button>
+</section>
+<!-- Quick Balance / Linked Instrument Strip -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">credit_card</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant font-semibold">Active Withdrawal Source</span>
+<div class="flex items-center gap-space-xs truncate">
+<span class="font-headline-sm text-body-lg font-semibold text-on-surface truncate">CIB Egypt</span>
+<span class="font-label-numeric text-label-numeric text-secondary font-medium tracking-wider">•• 4812</span>
+</div>
+</div>
+</div>
+<div class="text-right flex-shrink-0 pl-space-xs">
+<span class="font-label-caps text-label-caps uppercase text-primary font-bold bg-primary/10 px-2 py-1 rounded">Verified</span>
+</div>
+</section>
+<!-- The Three Booking Option Cards -->
+<section class="space-y-space-md">
+<div class="flex items-center justify-between px-0.5">
+<h3 class="font-headline-sm text-headline-sm text-on-background font-semibold">Available Delivery Modes</h3>
+<span class="font-label-caps text-label-caps text-secondary uppercase font-semibold">Cairo Metro</span>
+</div>
+<div class="space-y-space-md">
+<!-- Card 1: Join a group stop near you -->
+<div class="group bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all active:bg-surface-container-low cursor-pointer">
+<div class="flex items-start justify-between gap-space-sm mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">groups</span>
+</div>
+<span class="font-label-caps text-label-caps uppercase text-primary font-bold tracking-wider">Social Split</span>
+</div>
+<span class="font-label-numeric text-label-numeric font-bold text-on-surface bg-surface-container px-2 py-0.5 rounded">
+            From EGP 20/person
+          </span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">
+          Join a group stop near you
+        </h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 mb-space-md">
+          Split the vehicle fee with neighbors or coworkers. High density stops with 3-minute turnaround.
+        </p>
+<!-- Attendee Stack & Action Row -->
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex items-center gap-space-xs">
+<div class="flex -space-x-2">
+<img class="w-7 h-7 rounded-full object-cover shadow-sm bg-surface-container" data-alt="Close up studio portrait of a young Egyptian professional woman with soft lighting and natural skin tone" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxw3Xv6OASdgcAjWSk4HldpgwEKSgLjIfe9G-jqB4nnlu1V4Oj1EVUCNnHf_iRnbY2XiqQ4JWQzCs7ffuXgdzrDo2wpbXXN-4cQVByHRwR38tinwsm_4iqzAbS_K3vZ1n_svxe5ML1DHgE0_ogsb2RviMy9rIr4gslz80Sz_DYMiNR7KXMCOIvmvO6BEycUuy25XI2ZQaUXwo7qMb4C4RZIjcHsZBhh5EcqV0a3SM"/>
+<img class="w-7 h-7 rounded-full object-cover shadow-sm bg-surface-container" data-alt="Close up studio portrait of a smiling Egyptian man wearing navy collared shirt with clean neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8lLs3levOUNs7RMDhUQ5ozNtNqusctxY8ogMLlRz-Zelif5Ps5Q4XtlIS9SJjUNd3ExjPyXjVocNNOLTZuLSUznD4_SlIh81lpeHGYDlS59A0QAK-sh_QU2ni6QVou4LTUJWsy8v_6A3eaCIE9l0JJAn680jSyHT0opi0zcwsbL_a6hFC8UZt-EH67gZAXFhxlb4ZXKd6K6V-mUcLcIsGDK2U65zhJCxfU1dhkS8"/>
+<img class="w-7 h-7 rounded-full object-cover shadow-sm bg-surface-container" data-alt="Portrait of a modern young professional woman in Cairo with ambient warm light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCezfd2cbCGn2bb7zW9IuhfOJkvzfBAywFwHz0aI8KroqtcavqEQsl12a2uf4RL2FcP-pEXeTme6Qgc0Jw15yBi9YUdFH-DsC9efAs8eru0FX2CJoJUHtl7oeM7Zu-l4HB3fowWI5CX9TrD5pD6P-pi3kMA8E1mYs8ELm4oOWBNrBRdQ8DXoYqRjaJ6gU5caFPjh26MDgvojngViTztY5TJqmb4wrO-0H4nbWpjBBE"/>
+</div>
+<span class="font-label-numeric text-label-numeric font-semibold text-secondary ml-1">
+              +14 joined AUC Hub
+            </span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Card 2: Order to my location (EGP 100) -->
+<div class="group bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all active:bg-surface-container-low cursor-pointer">
+<div class="flex items-start justify-between gap-space-sm mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">near_me</span>
+</div>
+<span class="font-label-caps text-label-caps uppercase text-secondary font-bold tracking-wider">Direct Dispatch</span>
+</div>
+<span class="font-label-numeric text-label-numeric font-bold text-on-primary bg-primary px-2 py-0.5 rounded">
+            EGP 100 flat
+          </span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">
+          Order to my location
+        </h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 mb-space-md">
+          Dedicated mobile ATM van at your exact doorstep or building entrance in 20–30 mins.
+        </p>
+<div class="flex items-center justify-between pt-space-xs text-on-surface-variant">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">timer</span>
+<span class="font-label-numeric text-label-numeric font-medium text-on-surface">20–30m ETA Guaranteed</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Card 3: My company stop -->
+<div class="group bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all active:bg-surface-container-low cursor-pointer">
+<div class="flex items-start justify-between gap-space-sm mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">apartment</span>
+</div>
+<span class="font-label-caps text-label-caps uppercase text-primary font-bold tracking-wider">Corporate Hub</span>
+</div>
+<span class="font-label-caps text-label-caps uppercase font-bold text-primary bg-primary/10 px-2 py-0.5 rounded">
+            Fee Waived
+          </span>
+</div>
+<div class="mb-1">
+<div class="font-label-numeric text-label-caps text-secondary font-semibold uppercase tracking-wider">Designated Stop</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">
+            Vodafone Egypt HQ
+          </h4>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+          Covered under corporate contract • Zero booking fee • Daily 12:00 PM – 2:00 PM at Smart Village Plaza.
+        </p>
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex items-center gap-space-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-primary">schedule</span>
+<span class="font-label-numeric text-label-numeric font-medium text-on-surface">Next Window: Today 12:00 PM</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Mini Cairo Dispatch Operational Radar -->
+<section class="bg-surface-container-low rounded-xl p-space-md flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="relative flex items-center justify-center w-3 h-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</div>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">8 Mobile Van Terminals Active in East Cairo</span>
+</div>
+<span class="font-label-numeric text-label-numeric text-secondary">99.4% Dispense Rate</span>
+</section>
+</div>
+<!-- Modal Container for View OTP & Track (Interactive Micro-Experience) -->
+<div class="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm hidden items-end justify-center" id="otpModal">
+<div class="w-full max-w-lg bg-surface-container-lowest rounded-t-2xl p-space-lg space-y-space-md shadow-2xl transition-transform">
+<div class="w-12 h-1 bg-surface-container-highest rounded-full mx-auto"></div>
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-caps text-label-caps uppercase text-primary font-bold">ATM Terminal Verification</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-0.5">Mobile Van #04 OTP</h3>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface" id="closeOtpBtn">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- OTP Display Box -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col items-center justify-center space-y-space-xs">
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant tracking-widest">One-Time Dispense Pin</span>
+<div class="font-code-otp-mobile text-code-otp-mobile text-primary tracking-widest font-bold">
+        842 195
+      </div>
+<span class="font-label-numeric text-label-numeric text-secondary font-medium">Valid for next 18:42 mins</span>
+</div>
+<!-- Route details snippet -->
+<div class="space-y-space-xs pt-space-xs">
+<div class="flex justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Destination</span>
+<span class="font-semibold text-on-surface">AUC Gate 4, New Cairo</span>
+</div>
+<div class="flex justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Allocated Amount</span>
+<span class="font-label-numeric font-bold text-on-surface">EGP 2,500</span>
+</div>
+<div class="flex justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Linked Card</span>
+<span class="font-label-numeric text-secondary">CIB •• 4812</span>
+</div>
+</div>
+<button class="w-full h-12 bg-primary text-on-primary rounded-xl font-headline-sm text-headline-sm font-semibold flex items-center justify-center" id="dismissModalBtn">
+      Done
+    </button>
+</div>
+</div>
+<script>
+  (function initDashboard() {
+    const viewOtpBtn = document.getElementById('viewOtpBtn');
+    const otpModal = document.getElementById('otpModal');
+    const closeOtpBtn = document.getElementById('closeOtpBtn');
+    const dismissModalBtn = document.getElementById('dismissModalBtn');
+
+    function toggleModal(show) {
+      if (show) {
+        otpModal.classList.remove('hidden');
+        otpModal.classList.add('flex');
+      } else {
+        otpModal.classList.add('hidden');
+        otpModal.classList.remove('flex');
+      }
+    }
+
+    if (viewOtpBtn) {
+      viewOtpBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        toggleModal(true);
+      });
+    }
+
+    if (closeOtpBtn) closeOtpBtn.addEventListener('click', () => toggleModal(false));
+    if (dismissModalBtn) dismissModalBtn.addEventListener('click', () => toggleModal(false));
+    
+    // Tap outside to close
+    if (otpModal) {
+      otpModal.addEventListener('click', (e) => {
+        if (e.target === otpModal) toggleModal(false);
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.03)]" data-active-classes="text-primary font-semibold"><div class="flex justify-around items-center h-16 px-space-sm"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] px-space-xs transition-colors text-primary font-semibold" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">account_balance</span><span class="font-body-sm text-body-sm mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] px-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="group-stops" href="#"><span class="material-symbols-outlined text-[24px]">near_me</span><span class="font-body-sm text-body-sm mt-0.5">Group Stops</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] px-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="activity" href="#"><span class="material-symbols-outlined text-[24px]">receipt_long</span><span class="font-body-sm text-body-sm mt-0.5">Activity</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] px-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="profile" href="#"><span class="material-symbols-outlined text-[24px]">person</span><span class="font-body-sm text-body-sm mt-0.5">Profile</span></a></div></nav></body></html>
